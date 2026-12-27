@@ -88,6 +88,7 @@ patch_round9.py          patch_round10.py         patch_round11.py
 patch_round12.py         patch_modded_by.py
 patch_round13.py         patch_round13b.py          make_badge_pngs.py
 patch_round14.py         patch_round14b.py
+patch_round15.py
 ```
 
 (Some patches only apply once; a script that prints "already applied" or "not found" after a later

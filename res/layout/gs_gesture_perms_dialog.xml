@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:gravity="center_horizontal" android:layout_width="328.0dp" android:layout_height="wrap_content" android:background="@drawable/game_widget_space_common_dialog_bg" android:paddingStart="20.0dp" android:paddingEnd="20.0dp" android:paddingBottom="20.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:textSize="17.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="24.0dp" android:text="Two-thumb launch permissions" android:includeFontPadding="false" />
+    <TextView android:textSize="12.0sp" android:textColor="#99ffffff" android:gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8.0dp" android:text="Tap a permission to open its settings page" android:includeFontPadding="false" />
+    <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:id="@+id/gs_perm_row_overlay" android:background="#382a29" android:layout_width="match_parent" android:layout_height="58.0dp" android:layout_marginTop="18.0dp" android:paddingStart="18.0dp" android:paddingEnd="14.0dp" android:clickable="true" android:focusable="true">
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:text="Floating window" android:includeFontPadding="false" />
+        <TextView android:textSize="12.0sp" android:textColor="#99ffffff" android:id="@+id/gs_perm_state_overlay" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginEnd="6.0dp" android:includeFontPadding="false" />
+        <ImageView android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/gs_gamesir_arrow_right" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:gravity="center_vertical" android:id="@+id/gs_perm_row_autostart" android:background="#382a29" android:layout_width="match_parent" android:layout_height="58.0dp" android:layout_marginTop="8.0dp" android:paddingStart="18.0dp" android:paddingEnd="14.0dp" android:clickable="true" android:focusable="true">
+        <TextView android:textSize="14.0sp" android:textColor="@color/white" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_weight="1.0" android:text="Autostart" android:includeFontPadding="false" />
+        <ImageView android:layout_width="14.0dp" android:layout_height="14.0dp" android:src="@drawable/gs_gamesir_arrow_right" />
+    </LinearLayout>
+    <TextView android:textSize="15.0sp" android:textStyle="bold" android:textColor="@color/white" android:gravity="center" android:id="@+id/gs_perm_close" android:background="@drawable/gs_ok_button_bg" android:layout_width="match_parent" android:layout_height="42.0dp" android:layout_marginTop="18.0dp" android:text="Close" android:includeFontPadding="false" />
+</LinearLayout>

@@ -1,14 +1,19 @@
 package com.gamespace.helper;
 
-import android.app.AlertDialog;
+import android.app.Dialog;
 import android.content.ComponentName;
 import android.content.Context;
-import android.content.DialogInterface;
 import android.content.Intent;
+import android.graphics.Color;
+import android.graphics.drawable.ColorDrawable;
 import android.net.Uri;
 import android.os.Build;
 import android.provider.Settings;
 import android.view.View;
+import android.view.ViewGroup;
+import android.view.Window;
+import android.view.WindowManager;
+import android.widget.TextView;
 import android.widget.Toast;
 
 import java.io.BufferedReader;
@@ -19,10 +24,11 @@ import java.lang.reflect.Method;
  * Makes the "two-thumb launch needs permissions" note on Settings -> Launch clickable.
  *
  * The note view (id gs_gesture_note) is added to res/layout{,-v22}/gs_home_setting_startup.xml.
- * Tapping it lists the three permissions the gesture needs and opens the matching system page:
+ * Tapping it opens a Game Space-styled dialog (res/layout/gs_gesture_perms_dialog.xml, using the
+ * original Game Space dialog background / row colour / orange button) with two rows:
  *  - Floating window  -> Settings.ACTION_MANAGE_OVERLAY_PERMISSION (this app)
- *  - Autostart        -> vivo Permission Manager / i Manager activities (falls back to app details)
- *  - Background power -> battery optimisation / vivo manager pages (falls back to app details)
+ *  - Autostart        -> vivo Permission Manager / i Manager autostart activities
+ *                        (falls back to the App info page if none accepts the call)
  */
 public final class GesturePermsBridge {
     private static final String TAG = "GsGesturePerms";
@@ -34,13 +40,6 @@ public final class GesturePermsBridge {
             "com.iqoo.secure/com.iqoo.secure.ui.phoneoptimize.AddWhiteListActivity",
             "com.vivo.permissionmanager/com.vivo.permissionmanager.activity.PurviewTabActivity",
             "com.iqoo.secure/com.iqoo.secure.safeguard.SafeguardMainActivity"
-    };
-
-    private static final String[] BG_POWER = {
-            "com.iqoo.secure/com.iqoo.secure.ui.phoneoptimize.BgPowerActivity",
-            "com.iqoo.secure/com.iqoo.secure.safeguard.BatteryActivity",
-            "com.iqoo.secure/com.iqoo.secure.safeguard.PurviewTabActivity",
-            "com.android.settings/com.android.settings.Settings$HighPowerApplicationsActivity"
     };
 
     private GesturePermsBridge() {
@@ -60,7 +59,7 @@ public final class GesturePermsBridge {
                 @Override
                 public void onClick(View v) {
                     try {
-                        showMenu(v.getContext());
+                        showDialog(v.getContext());
                     } catch (Throwable t) {
                         android.util.Log.w(TAG, "click: " + t);
                     }
@@ -80,31 +79,79 @@ public final class GesturePermsBridge {
         }
     }
 
-    private static void showMenu(final Context ctx) {
+    private static void showDialog(final Context ctx) {
         final Context app = ctx.getApplicationContext();
-        boolean overlay = canOverlay(app);
-        String[] items = {
-                "Floating window  ·  " + (overlay ? "allowed" : "not allowed"),
-                "Autostart  ·  open the app autostart list",
-                "Background power usage  ·  allow this app"
-        };
-        try {
-            AlertDialog d = new AlertDialog.Builder(ctx, android.R.style.Theme_DeviceDefault_Dialog_Alert)
-                    .setTitle("Two-thumb launch permissions")
-                    .setItems(items, new DialogInterface.OnClickListener() {
-                        @Override
-                        public void onClick(DialogInterface dialog, int which) {
-                            if (which == 0) openOverlay(ctx, app);
-                            else if (which == 1) openAutoStart(ctx, app);
-                            else openBgPower(ctx, app);
-                        }
-                    })
-                    .setNegativeButton("Close", null)
-                    .create();
-            d.show();
-        } catch (Throwable t) {
-            android.util.Log.w(TAG, "dialog: " + t);
+        Dialog dlg = new Dialog(ctx);
+        dlg.requestWindowFeature(Window.FEATURE_NO_TITLE);
+        int layoutId = ctx.getResources().getIdentifier("gs_gesture_perms_dialog", "layout", ctx.getPackageName());
+        if (layoutId == 0) {
+            android.util.Log.w(TAG, "dialog layout missing");
+            return;
         }
+        View content = View.inflate(ctx, layoutId, null);
+        dlg.setContentView(content);
+
+        Window w = dlg.getWindow();
+        if (w != null) {
+            w.setBackgroundDrawable(new ColorDrawable(Color.TRANSPARENT));
+            w.addFlags(WindowManager.LayoutParams.FLAG_DIM_BEHIND);
+            WindowManager.LayoutParams lp = w.getAttributes();
+            lp.dimAmount = 0.6f;
+            lp.gravity = android.view.Gravity.CENTER;
+            lp.width = ViewGroup.LayoutParams.WRAP_CONTENT;
+            lp.height = ViewGroup.LayoutParams.WRAP_CONTENT;
+            w.setAttributes(lp);
+        }
+
+        // status label for the floating-window row
+        int stateId = ctx.getResources().getIdentifier("gs_perm_state_overlay", "id", ctx.getPackageName());
+        if (stateId != 0) {
+            View sv = content.findViewById(stateId);
+            if (sv instanceof TextView) {
+                boolean ok = canOverlay(app);
+                ((TextView) sv).setText(ok ? "Allowed" : "Not allowed");
+                ((TextView) sv).setTextColor(ok ? 0xFFFF5A2A : 0x99FFFFFF);
+            }
+        }
+
+        int rowOverlay = ctx.getResources().getIdentifier("gs_perm_row_overlay", "id", ctx.getPackageName());
+        if (rowOverlay != 0) {
+            View v = content.findViewById(rowOverlay);
+            if (v != null) {
+                v.setOnClickListener(new View.OnClickListener() {
+                    @Override
+                    public void onClick(View x) {
+                        openOverlay(ctx, app);
+                    }
+                });
+            }
+        }
+        int rowAuto = ctx.getResources().getIdentifier("gs_perm_row_autostart", "id", ctx.getPackageName());
+        if (rowAuto != 0) {
+            View v = content.findViewById(rowAuto);
+            if (v != null) {
+                v.setOnClickListener(new View.OnClickListener() {
+                    @Override
+                    public void onClick(View x) {
+                        openAutoStart(ctx, app);
+                    }
+                });
+            }
+        }
+        int closeId = ctx.getResources().getIdentifier("gs_perm_close", "id", ctx.getPackageName());
+        final Dialog d = dlg;
+        if (closeId != 0) {
+            View v = content.findViewById(closeId);
+            if (v != null) {
+                v.setOnClickListener(new View.OnClickListener() {
+                    @Override
+                    public void onClick(View x) {
+                        d.dismiss();
+                    }
+                });
+            }
+        }
+        dlg.show();
     }
 
     private static void openOverlay(Context ctx, Context app) {
@@ -124,19 +171,6 @@ public final class GesturePermsBridge {
 
     private static void openAutoStart(Context ctx, Context app) {
         if (tryOpen(ctx, app, AUTO_START, "Autostart")) return;
-        openAppDetails(ctx, app);
-    }
-
-    private static void openBgPower(Context ctx, Context app) {
-        if (tryOpen(ctx, app, BG_POWER, "Background power usage")) return;
-        try {
-            Intent i = new Intent(Settings.ACTION_IGNORE_BATTERY_OPTIMIZATION_SETTINGS);
-            i.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
-            ctx.startActivity(i);
-            return;
-        } catch (Throwable t) {
-            android.util.Log.w(TAG, "battery list: " + t);
-        }
         openAppDetails(ctx, app);
     }
 
