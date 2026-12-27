@@ -1,0 +1,391 @@
+领取成功！|||Claimed successfully!
+1、该权益为游戏中心VIP9等级特权，领取后请前往游戏中心领取；         \n2、请保证游戏中登录的账号与当前领取账号一致|||1. This benefit is a Game Center VIP9 privilege; claim it in Game Center after this.\n2. Make sure the account used in the game matches your claiming account.
+去开启|||Go turn it on
+无法重复领取|||Cannot claim twice
+加速权益正在生效中，请体验完成后再次领取|||The boost benefit is active; claim again once you finish using it
+好的|||OK
+你有30天加速权益待领|||You have a 30-day boost benefit waiting
+权益保留倒计时|||Benefit expires in
+领取|||Claim
+精彩时刻|||Highlights
+更多精彩|||More highlights
+我的游戏|||My Games
+手机游戏|||Phone games
+Steam游戏|||Steam games
+退出 Steam|||Sign out of Steam
+Steam游戏成就|||Steam achievements
+我的成就|||My achievements
+绑定Steam账号|||Link Steam account
+游戏|||Games
+授权显示全部照片|||Allow all photos
+游戏手柄|||Gamepad
+支持多个品牌蓝牙手柄，配合投屏实现沉浸式体验。\n使用iQOO手柄，体验Master Touch背部触控，游戏党必备神器。|||Supports Bluetooth controllers from many brands for an immersive cast experience.\nUse an iQOO controller for Master Touch back-panel control.
+连接|||Connect
+手柄设置|||Controller settings
+蓝牙|||Bluetooth
+未发现附近设备，请检查蓝牙设置|||No nearby devices found. Check Bluetooth settings.
+刷新|||Refresh
+游戏投屏|||Game cast
+熄屏投屏|||Cast with screen off
+小贴士|||Tips
+返回桌面|||Back to home screen
+结束投屏|||Stop casting
+大屏模式投屏中，请通过手柄操作|||Casting in big-screen mode; use the controller
+大屏模式时，手机和游戏空间不互通|||In big-screen mode the phone and Game Space do not share state
+索尼k700-OLED|||Sony K700-OLED
+虚拟手柄|||Virtual controller
+连接手柄|||Connect controller
+切至镜像投屏|||Switch to mirror cast
+光标模式|||Cursor mode
+支持游戏|||Supported games
+确认|||Confirm
+游戏投屏小贴士|||Game cast tips
+电视投屏连接后打开游戏，通过投屏悬浮球将游戏应用单独投至大屏，畅享全屏沉浸体验。|||After connecting to a TV, open a game and use the cast floating ball to send just the game to the big screen.
+电视投屏|||TV cast
+最近投屏：索尼k700-OLED|||Last cast: Sony K700-OLED
+镜像投屏中|||Mirror casting
+大屏显示内容和手机相同，需要手机与电视连接到同一WLAN。|||The big screen shows the same as the phone. Phone and TV must be on the same WLAN.
+教程|||Tutorial
+镜像模式|||Mirror mode
+仅投屏游戏画面，手机可进行其他操作，需使用有线DP连接/WLAN连接。|||Casts only the game; the phone stays usable. Needs wired DP or WLAN.
+游戏大屏模式|||Game big-screen mode
+电脑投屏|||PC cast
+直播助手投屏|||Live assistant cast
+2K画质更清晰|||2K is sharper
+投屏中|||Casting
+查看详情|||View details
+vivo办公套件|||vivo Office Suite
+键鼠操控更精准|||Keyboard and mouse for finer control
+确定关闭游戏回忆？|||Turn off Game Memories?
+关闭游戏回忆后仍保留已生成的游戏回忆，但无法再获取最新的专属游戏回忆哦~|||Turning it off keeps memories already generated, but no new ones will be made.
+确定关闭|||Turn off
+取消|||Cancel
+确定删除此封面吗|||Delete this cover?
+删除后仅从封面列表移除，不删除手机图片，后续可在相册重新选取使用。|||It is removed from the cover list only; the image stays in your gallery.
+暂不删除|||Keep it
+确定删除|||Delete
+动态图片|||Animated image
+当前版本：|||Current version:
+升级新版本|||Update to new version
+最新版本：2.40\n更新说明：\n1.更新内容更新内容更新内容更新内容协议xxxxx；文案示意文案示意文案示意文案示意文案示意文案示意文案示意文案示意文案示意文案示意；\n2.更新内容更新内容更新内容更新内容文案示意文案示意文案示意文案示意；\n3.更新内容更新内容更新内容更新内容文案示意文案示意文案示意文案示意文案示意文案示意文案示意文案示意文案示意更新内容更新内容文案示意。\n4.更新内容更新内容更新内容更新内容文案示意文案示意文案示意文案示意文案示意文案示意文案示意文案示意文案示意更新内容更新内容文案示意。|||Latest version: 2.40\nRelease notes:\n1. Sample update notes.\n2. Sample update notes.\n3. Sample update notes.\n4. Sample update notes.
+休眠时间|||Sleep time
+开启后，十字键将不会触发斜向方向|||When on, the D-pad will not trigger diagonal directions
+左摇杆其他设置|||Left stick settings
+右摇杆其他设置|||Right stick settings
+可选择Switch或Xbox布局，各按键位置有差异|||Choose Switch or Xbox layout; button positions differ
+设置后，手柄将按新的键位映射输出|||The controller will use the new button mapping
+开启时，左右侧颜色将同步调整|||When on, left and right colours change together
+扳机死区|||Trigger dead zone
+左扳机死区|||Left trigger dead zone
+设置后，扳机按压到该设置区域时，电脑才会激活按键|||When set, the left trigger activates only once pressed past this area
+右扳机死区|||Right trigger dead zone
+快速扳机|||Fast trigger
+支持多个品牌蓝牙手柄，配合投屏实现沉浸式体验|||Supports Bluetooth controllers from many brands for an immersive cast experience
+查看|||View
+断开手柄连接|||Disconnect controller
+确认断开 iQOO 游戏手柄连接？|||Disconnect the iQOO controller?
+确认断开|||Disconnect
+设为封面|||Set as cover
+自定义|||Custom
+确定|||OK
+游戏数据|||Game data
+更多数据|||More data
+Lv1.硬质纪元|||Lv1. Hard Era
+开启照片/视频权限，\n畅享精彩时刻|||Allow photo/video access to enjoy Highlights
+游戏中的截图、录屏\n会在这里展示哦～|||Screenshots and recordings from your games will appear here
+了解更多|||Learn more
+游戏生涯|||Career
+游戏时长|||Play time
+游戏数量|||Games
+账号价值|||Account value
+玩过|||Played
+徽章|||Badges
+成就|||Achievements
+登录查看获得的成就|||Sign in to see achievements
+资讯|||News
+我的游戏回忆|||My Game Memories
+14分钟|||14 min
+排位赛|||Ranked match
+未完待续…继续收集能量吧|||To be continued… keep collecting energy
+取下|||Remove
+当前|||Current
+设为当前星球|||Set as current planet
+任 务|||Tasks
+星际商店|||Star shop
+开启快捷进入|||Enable quick launch
+游戏空间原子组件|||Game Space widget
+添加组件到桌面，快速启动游戏|||Add the widget to your home screen for quick game launch
+添加|||Add
+请通过手机连接手柄后操作大屏|||Connect a controller to the phone to control the big screen
+手柄专区|||Controller zone
+游戏中心|||Game Center
+游戏时长: |||Play time: 
+快捷启动|||Quick launch
+开始游戏|||Start game
+距开服还有|||Opens in
+预约|||Pre-register
+秒玩|||Play now
+START云游戏|||START cloud gaming
+打开|||Open
+游戏模式|||Game mode
+省电模式|||Power saving
+均衡模式|||Balanced
+网络加速|||Network boost
+开启后可降低网络延迟|||Reduces network latency when on
+后台加载|||Background loading
+后台提前加载,每次超快速启动(该功能每次仅支持1款游戏哦~)|||Pre-load in the background for faster launches (one game at a time)
+一键加速|||One-tap boost
+开启游戏时自动清理后台和内存|||Clears background apps and memory when a game starts
+屏蔽通知|||Block notifications
+游戏运行时将不显示通知提示|||Hides notifications while a game is running
+防误触|||Touch protection
+可缩短导航手势、状态栏区域，设置后对所有游戏生效（仅支持横屏游戏）|||Shortens the nav gesture and status bar areas for all landscape games
+前往游戏魔盒设置|||Open Game Cube settings
+对游戏魔盒的相关功能进行设置，如游戏服务、特色游戏功能等|||Configure Game Cube features such as game services and special tools
+前往设置|||Open system settings
+游戏空间设置|||Game Space settings
+常规设置|||General
+启动设置|||Launch
+魔盒设置|||Game Cube
+Steam设置|||Steam
+王者荣耀|||Honor of Kings
+封面管理|||Cover management
+游戏加速|||Game boost
+常规工具|||General tools
+将游戏空间原子组件添加到桌面，可快捷启动、更新游戏|||Add the Game Space widget to your home screen to launch and update games quickly
+立即添加|||Add now
+游戏空间快捷方式|||Game Space shortcut
+将游戏空间图标添加到桌面，可快捷进入游戏空间|||Add a Game Space icon to your home screen
+游戏战绩卡片|||Game record card
+在游戏信息卡片中展示游戏战绩，可快捷查看王者荣耀近期战绩|||Shows game records on the game card for recent Honor of Kings matches
+游戏回忆|||Game Memories
+基于游戏图片或视频自动生成游戏回忆，可在游戏生涯查看|||Creates memory videos from your game photos and clips; view them in Career
+游戏音效相关设置|||Game sound settings
+开启|||On
+关闭|||Off
+跟随系统|||Follow system
+启动振动|||Launch vibration
+启动游戏空间时，振动效果控制（注意：系统开启静音模式，空间振动默认关闭）|||Controls vibration when Game Space launches (off in silent mode)
+空间灯效|||Space light effect
+游戏肩键启动空间|||Launch with shoulder buttons
+桌面状态下同时按压L、R游戏肩键，可快捷进入游戏空间|||On the home screen, press both L and R shoulder buttons to open Game Space
+屏幕压感启动空间|||Launch with pressure-sensitive screen
+同时按压R、L压感区进入游戏空间|||Press both pressure zones (L and R) to enter Game Space
+双指按压启动游戏空间|||Launch with a two-thumb press
+在桌面，双手同时按压设备两侧区域，启动游戏空间|||On the home screen, hold both thumbs on the two sides of the screen to launch Game Space
+Steam游戏资源存储占用|||Steam data storage
+滤资源用于支持用户在游戏空间玩Steam游难，当前已使用0M存储空间|||Resources that let you play Steam games in Game Space; currently using 0 MB
+清除数据|||Clear data
+卸载插件|||Uninstall plugin
+删除插件|||Delete plugin
+加载中...|||Loading…
+开启游戏回忆|||Enable Game Memories
+vivo短视频更新中|||vivo Short Video is updating
+等待授权|||Waiting for authorization
+游戏回忆功能由vivo短视频提供支持|||Game Memories is powered by vivo Short Video
+前往同意用户服务协议|||Go accept the user agreement
+暂无，将自动生成并推送|||None yet; they will be generated automatically
+恭喜！你的精彩时刻照片超过20张，游戏回忆功能正式开启！我们会用这些珍贵的瞬间，不定期为你自动生成精彩游戏回忆视频，带你重温那些快乐与感动的时光！|||Congrats! You have more than 20 highlight photos, so Game Memories is now on! We will occasionally create memory videos from these moments.
+可前往游戏空间首页-设置-游戏回忆关闭该功能|||Turn it off in Game Space Home → Settings → Game Memories
+知道了|||Got it
+可前往游戏空间首页-设置-常规设置-游戏回忆关闭该功能|||Turn it off in Game Space Home → Settings → General → Game Memories
+同意使用vivo短视频服务|||Agree to use vivo Short Video
+游戏回忆服务由vivo短视频提供支持，请点击同意用户服务协议，开启功能|||Game Memories is powered by vivo Short Video; accept the agreement to enable it
+打开vivo短视频|||Open vivo Short Video
+更新时间:2024-10-27|||Updated: 2024-10-27
+杭州萌视科技有限公司|||Hangzhou Mengshi Technology Co., Ltd.
+不在本设备|||Not on this device
+空空如也，去游戏中心逛逛～|||Nothing here yet. Browse Game Center
+去逛逛|||Browse
+有能量|||Energy available
+前往游戏中心|||Go to Game Center
+游戏推荐|||Recommendations
+游戏周边|||Game accessories
+多端互联|||Multi-device
+游戏库|||Game library
+点击获取战绩|||Tap to get records
+获取战绩|||Get records
+请先下载安装第三方应用「UU远程」|||Please install the third-party app UU Remote first
+电脑串流|||PC streaming
+远程控制|||Remote control
+高清画质|||HD quality
+低延迟串流|||Low-latency streaming
+连接电脑，随时随地畅玩PC游戏|||Connect your PC and play PC games anywhere
+下载UU远程|||Download UU Remote
+游戏中心送你 30天 网络加速体验|||Game Center gifts you 30 days of network boost
+稍后领取|||Claim later
+开启全部照片与视频权限，以显示游戏中的截图和录屏|||Allow access to all photos and videos to show your game screenshots and recordings
+开启权限|||Allow access
+游戏回忆仅支持在WiFi下生成并推送。请开启游戏中心通知权限，以便及时获得你的专属游戏回忆|||Game Memories are created and sent on Wi-Fi only. Allow notifications to get yours in time.
+去授权|||Authorize
+你暂时没有Steam游戏哦～|||You have no Steam games yet
+返回首页|||Back to home
+Steam服务插件安装中|||Installing Steam plugin
+安装后即可绑定Steam|||Install to link Steam
+绑定账号即可查看Steam游戏库|||Link your account to view your Steam library
+在手机上也能玩STEAM游戏~|||Play Steam games on your phone
+在手机上也能玩Steam游戏~|||Play Steam games on your phone
+重新同步|||Sync again
+绑定账号可同步个人资料|||Link your account to sync your profile
+去看看|||Check it out
+账号：|||Account:
+此账户受到手机验证器保护|||This account is protected by Steam Guard
+改为验证码绑定|||Use a code instead
+获取路径：Steam令牌页-右下角设置-获取Steam令牌验证码|||Find it in: Steam Guard → Settings (bottom right) → Steam Guard code
+验证码错误，请重新输入|||Wrong code, try again
+确认绑定|||Link account
+Steam账号绑定|||Link Steam account
+请输入Steam账号|||Enter Steam account
+密码|||Password
+请输入密码|||Enter password
+或使用手机Steam|||or use Steam Mobile
+扫码绑定|||Scan QR to link
+扫码成功|||Scan successful
+请通过手机确认|||Confirm on your phone
+登录仅用于绑定，不会收集使用个人信息|||Sign-in is only for linking; no personal data is collected
+前往游戏库查看|||View in Game Library
+透明度|||Transparency
+键盘|||Keyboard
+性能设置|||Performance
+显卡直通模式|||GPU passthrough mode
+AI超级插帧|||AI frame interpolation
+省电|||Power saving
+流畅|||Smooth
+均衡|||Balanced
+增强|||Enhanced
+清晰|||Clear
+极致|||Extreme
+开启帧数限制|||Enable FPS limit
+帧数限制|||FPS limit
+vivo游戏中心需要申请您的照片与视频权限\n以显示您在游戏中的截图、录屏|||vivo Game Center needs photo and video access to show your in-game screenshots and recordings
+下次不再提示|||Do not show again
+即将加载“云游戏”（40M），首次加载会同时加载扩展引擎（5.3M），保证更佳游戏体验！|||Loading Cloud gaming (40 MB). The first load also loads an extension engine (5.3 MB) for a better experience.
+启动|||Launch
+退出|||Exit
+我|||Me
+分|||pts
+请连接手柄并将游戏设置为手柄模式|||Connect a controller and set the game to controller mode
+1. 连接手柄|||1. Connect a controller
+2. 开启光标模式，通过摇杆控制光标、按X键确认点击|||2. Turn on Cursor mode: move with the stick, press X to click
+3. 进入游戏设置页，选择设置-操控设置-手柄操作|||3. In the game, go to Settings → Controls → Controller
+我知道了|||Got it
+开启光标模式|||Turn on Cursor mode
+请先将游戏设置为手柄模式|||Set the game to controller mode first
+已连接手柄，确认将游戏切换为手柄操作|||Controller connected. Switch the game to controller input?
+确认切换|||Switch
+点击 |||Tap 
+可打开游戏空间设置|||to open Game Space settings
+光标模式已开启，同时按 |||Cursor mode is on. Hold 
+ 可关闭|||to turn it off
+开启/关闭光标模式|||Toggle Cursor mode
+返回|||Back
+设置|||Settings
+是否退出游戏大屏模式？|||Exit game big-screen mode?
+结束后大屏将不展示手机或游戏画面|||After exiting, the big screen will no longer show the phone or game
+陀螺仪校正中|||Calibrating gyroscope
+正在校正… 请将手柄防止在静止的水平面上|||Calibrating… place the controller on a flat, still surface
+是否开启镜像模式？|||Enable Mirror mode?
+开启镜像模式会关闭当前大屏模式，且大屏展示内容将与手机相同。|||Mirror mode closes the current big-screen mode and shows the phone screen on the big screen.
+不再提示|||Do not show again
+XBOX 布局|||XBOX layout
+PS5 布局|||PS5 layout
+switch 布局|||Switch layout
+开始校准|||Start calibration
+镜像投屏|||Mirror cast
+是否切换为镜像模式？|||Switch to Mirror mode?
+以镜像模式打开|||Open in Mirror mode
+暂无游戏数据|||No game data yet
+(小游戏暂未统计时长)|||(Mini games are not timed yet)
+删除|||Delete
+游戏空间, 暂未支持语音播报，请谅解|||Game Space does not support voice reading yet
+尚未解锁，努力收集能量吧|||Not unlocked yet. Keep collecting energy
+已经为你保留最高秘境等级，在本地数据和账号数据中已为你选取最高等级的数据。|||We kept the highest realm level for you, picking the highest between local and account data.
+本地秘境等级|||Local realm level
+保留最高等级|||Keep highest level
+账号秘境等级|||Account realm level
+秘境等级|||Realm level
+确认迁移|||Confirm migration
+重要提示！|||Important!
+仍要取消|||Cancel anyway
+秘境数据迁移仅⽀持⾸次进⼊时有效，取消后将⽆法进⾏数据迁移，请谨慎选择！|||Realm data migration only works on first entry. Once cancelled it cannot be repeated.
+秘境账号迁移|||Realm account migration
+进入探索|||Start exploring
+登录账号后，游戏礼包、礼券等专享福利会 发送至该账户，每个vivo账户只能绑定唯一 游戏空间|||After signing in, gift packs and coupons go to that account. Each vivo account can link one Game Space.
+网络异常，迁移失败，请稍后重试|||Network error, migration failed. Try again later.
+登录vivo账号享受更多福利|||Sign in with your vivo account for more benefits
+网络请求错误，请稍后重试|||Network error. Please try again later.
+你可以去vivo游戏中心下载海量精品游戏|||Download great games from vivo Game Center
+"在使用应用和游戏过程中，我们需要定位，读联系人，读短信，获取应用列表，悬浮球： 1.定位:为您提供本地化积分商城服务。 2.读取联系人:向您认识的人分享内容。 3.读取短信:查询验证码实现快速登录。 4.应用列表信息:判断是否为您在游戏中展示悬浮球。 5.悬浮球权限:用于管理游戏账号、提供游戏VIP、游戏大会员、问题帮助、内容资讯等服务。"|||Permissions explanation from the original app (location, contacts, SMS, app list, floating ball).
+"还没有数据呢~ 您玩过的游戏都将被记录在这里哦"|||"No data yet. The games you play will be recorded here"
+"授权后，即可在此查 看王者荣耀战绩~"|||"Authorize to see your Honor of Kings records here"
+第%1$d名|||#%1$d
+失败|||Lost
+胜利|||Victory
+敌方失败|||Enemy lost
+敌方胜利|||Enemy won
+总经济：%1$.1f万|||Total gold: %1$.1f0k
+%d分钟|||%d min
+我方失败|||Our team lost
+我方胜利|||Our team won
+更多 >|||More >
+我的比赛|||My matches
+"太久没有游戏 暂时没有检测到 最近的比赛哟～"|||"No recent matches found"
+"很久没玩了吧！ 暂时没检测到 最近比赛哦～"|||"No recent matches found"
+游戏数据由王者营地app提供，|||Match data provided by Camp of Kings
+<u>查看更多</u>|||<u>View more</u>
+"点击后，即可在此查 看王者荣耀战绩~"|||"Tap to see your Honor of Kings records here"
+该账号已迁移过数据，请切换账号后重试|||This account was already migrated. Switch accounts and try again.
+闪电启动|||Flash launch
+可以投屏连手柄玩啦|||You can cast and play with a controller now
+检查权限是否开启|||Check that permissions are enabled
+请选择需要关联的游戏|||Choose a game to link
+开启光标模式后，可通过摇杆控制光标位置，通过%s键点击|||With Cursor mode on, move the cursor with the stick and press %s to click
+光标模式（同时长按0.5秒%s可快捷开启/关闭）|||Cursor mode (hold %s for 0.5 s to toggle)
+编辑|||Edit
+分享|||Share
+星币x%d|||Star coins x%d
+恭喜获得一枚星币，在后续版本星球商店中兑换礼包、礼券等奖励|||You earned a star coin! Redeem it for gifts in the Star shop in a later version.
+挂件|||Charm
+全部星球|||All planets
+启动音效|||Launch sound
+按键压感启动空间|||Launch with pressure-sensitive buttons
+关联游戏后，手机碰一碰徽章即可启动指定游戏。|||Link a game, then tap the badge with your phone to launch it.
+玩法：手机和徽章碰一碰即可启动 %s。|||How it works: tap the badge with your phone to launch %s.
+将同时删除本地文件|||Local files will also be deleted
+确定删除此图片|||Delete this image?
+按游戏排序|||Sort by game
+在游戏中的截图、录屏，会在这里显示哦~|||Screenshots and recordings from your games will appear here
+游戏回忆服务由vivo短视频提供支持，检测到您当前版本不支持该功能，点击更新至最新版。|||Game Memories is powered by vivo Short Video; your version does not support it. Tap to update.
+升级vivo短视频服务|||Update vivo Short Video
+按时间排序|||Sort by time
+头像|||Avatar
+不在首页展示|||Hide from home
+立即打开|||Open now
+发现更好玩|||Discover more fun
+这里是你的专属游戏基地，热门游戏已经集合，快挑几款加入游戏库吧～|||This is your own game base. Popular games are gathered here; pick a few to add to your library.
+欢迎来到游戏空间！|||Welcome to Game Space!
+，欢迎使用游戏空间|||, welcome to Game Space
+下一步|||Next
+玩转徽章|||Get the most out of badges
+提示|||Tip
+您的QQ版本较低，请先升级至最新版本。|||Your QQ version is too old; please update it first.
+即将加载“云游戏”（%1$s），加载完成即可一键打开！|||Loading Cloud gaming (%1$s). Once loaded you can open it with one tap.
+“云游戏”（%1$s）更新完成后才可进入，优化您的使用体验！|||Cloud gaming (%1$s) must finish updating before you can enter.
+即将加载云游戏|||Loading cloud gaming
+云游戏更新|||Cloud gaming update
+腾讯START云游戏|||Tencent START cloud gaming
+云游戏无需下载，一键畅玩精品大作|||Cloud gaming needs no download. Play great titles with one tap.
+抢先体验|||Early access
+全部游戏|||All games
+主要的游戏类型是%s|||Your main game genre is %s
+您的游戏时段主要发生在%s|||You mainly play during %s
+进入秘境|||Enter realm
+近7日游戏评价|||Last 7 days review
+秘境排行榜|||Realm leaderboard
+近7日游戏时长分布|||Last 7 days play time
+机型:%s|||Model: %s
+数据来自 「vivo游戏空间」|||Data from vivo Game Space
+返回迁移|||Back to migration
+绑定成功|||Linked
+服务器错误，请稍后重试|||Server error. Please try again later.
+登录状态过期|||Sign-in expired

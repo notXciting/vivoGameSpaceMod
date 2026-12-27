@@ -1,0 +1,30 @@
+# build artifacts
+*.apk
+*.apk.idsig
+*.dex
+*.class
+*.log
+helper/classes/
+helper/dex/
+
+# decoded / original app (never committed - vivo code, gigabytes)
+decoded/
+extraction/
+analysis/
+
+# signing material - NEVER commit
+*.jks
+*.keystore
+*.p12
+keystore.properties
+signing/
+
+# python
+__pycache__/
+*.pyc
+
+# OS / editor
+Thumbs.db
+.DS_Store
+.idea/
+.vscode/
