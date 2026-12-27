@@ -27,7 +27,10 @@ Open **Releases → v7.2.92.4** and download `GameSpace-Extracted.apk`. Install 
 - **Two-thumb launch gesture** – on the phone's home screen, hold the phone sideways and rest both thumbs
   on the two ends of the screen for ~0.6 s → Game Space opens. Switch: *Settings → Launch → Launch with a
   two-thumb press*. No overlay windows are used, so icons stay tappable; the service survives
-  swiping Game Space out of Recents.
+  swiping Game Space out of Recents. Under the switch a red note reads
+  *"Needs floating window & autostart permissions - tap to enable"*; tapping it opens a Game Space–styled
+  dialog with **Floating window** (shows Allowed / Not allowed, opens Display over other apps) and
+  **Autostart** (opens vivo's autostart page) shortcuts.
 - Game Center button (top right), Game Center promo card and the planet icon have been removed.
 
 ### Game library
@@ -63,18 +66,20 @@ Open **Releases → v7.2.92.4** and download `GameSpace-Extracted.apk`. Install 
 
 ### Settings
 - Fully English; the FAQ (book) icon next to the close button was removed.
-- **Launch** tab: original launch sound / vibration settings plus the *Launch with a two-thumb press*
-  switch wired to the real gesture service (it is shown on every model).
-- **Game Cube** tab: opens system Game Cube settings; a red **"Modded by Jee"** credit line was added.
+- **Launch** tab: original launch sound / vibration settings (sound button labelled **Auto** instead of
+  the long *Follow system*) plus the *Launch with a two-thumb press* switch wired to the real gesture
+  service (it is shown on every model) and its red permissions note / dialog.
+- **Game Cube** tab: opens system Game Cube settings (**Open** button) with a red **"Modded by Jee"**
+  credit line.
 
 ### Translation / clean-up
 - English UI throughout: ~793 string resources, ~1,053 layout text attributes and ~164 hard-coded
   code literals translated, `values-zh-rCN` removed (it overrode the English defaults on Chinese ROMs),
   and baked-in Chinese label images replaced ("Recently added", "Recently played", "Not on this phone",
-  "New release").
+  "New release", the **"In use"** cover badge and the **"Recent"** rail tag).
 - Time units translated ("h", "min").
-- Privacy agreement dialog, hide-app dialog, permission prompts, Settings labels and time-of-day
-  names translated.
+- Privacy agreement dialog, hide-app dialog, Game Memories "Got it" dialog, permission prompts,
+  Settings labels and time-of-day names translated.
 - Original Game Center / GameCube rows and buttons removed from Game Space wherever they led to the
   Game Center store/community.
 
@@ -143,6 +148,11 @@ vivo account, so they cannot work in a side-loaded, re-signed app and are left a
   ends of the panel while the phone is physically sideways (accelerometer) and the launcher is in
   the foreground, for 0.6 s hold; no overlay; foreground service with a watchdog alarm and a
   BOOT_COMPLETED / MY_PACKAGE_REPLACED receiver; quiet `IMPORTANCE_MIN` notification channel.
+- `GesturePermsBridge` — makes the red permissions note under the two-thumb switch clickable: shows a
+  Game Space-styled dialog (`res/layout/gs_gesture_perms_dialog.xml`, original dialog 9-patch + row
+  colour + orange button) with **Floating window** (live Allowed / Not allowed, opens
+  `ACTION_MANAGE_OVERLAY_PERMISSION`) and **Autostart** (opens vivo Permission Manager autostart pages,
+  through Shizuku `am start` if a direct call is refused, else App info).
 
 **Smali / resource patches** (see `patches/`)
 - `CommonHelpers.g()` forced true → the *Launch with a two-thumb press* row is shown on every model;
@@ -150,9 +160,10 @@ vivo account, so they cannot work in a side-loaded, re-signed app and are left a
 - `GameSpaceHomePage`/layout patches: Game Center button, promo card, planet icon removed;
   Recommendations tab → Highlights (Game Memories); Career tab → Game data (usage screen);
   library tabs removed; Realm leaderboard hidden; FAQ icon hidden; time-of-day English;
-  "Modded by Jee" credit added to the Game Cube settings tab.
+  "Modded by Jee" credit (red) added to the Game Cube settings tab; launch-sound button shortened
+  to **Auto**, Game Cube button to **Open**.
 - Translation files and label images in `patches/translate_v3.py`, `patches/apply_translations.py`,
-  `patches/make_label_pngs.py`, `patches/zh_en_map.txt`.
+  `patches/make_label_pngs.py`, `patches/make_badge_pngs.py`, `patches/zh_en_map.txt`.
 
 ## Repository layout
 
@@ -160,6 +171,7 @@ vivo account, so they cannot work in a side-loaded, re-signed app and are left a
 helper/src/com/gamespace/helper/   Java sources of the mod's runtime (compiled into classes8.dex)
 helper/shizuku_libs/               Shizuku API 13.1.5 jars (api, aidl, shared, provider)
 patches/                           Python patch scripts applied to the apktool-decoded app + translation map
+res/layout/                        Extra layouts added to the APK (gs_gesture_perms_dialog.xml, gs_manage_apps*.xml)
 tools/                             build_helper.ps1, add_helper_dex.py, sign.ps1
 docs/PHASE1_REPORT.md              Analysis of the original Game Center APK (entry points, deps, feasibility)
 BUILDING.md                        How to rebuild the APK from Game Center 7.2.92.4
