@@ -1,4 +1,4 @@
-# vivo Game Space — standalone mod (Modded by Jee)
+﻿# vivo Game Space — standalone mod (Modded by Jee)
 
 A standalone **Game Space** for vivo / iQOO (OriginOS) phones, extracted from **vivo Game Center 7.2.92.4**
 (`com.vivo.game`) and repackaged as `com.gamespace.standalone`, so that Game Space can be launched and
@@ -11,7 +11,7 @@ all the Game Space screens.
 | Version | **7.2.92.4** (versionCode 72924) – same version as the original Game Center it was extracted from |
 | minSdk / targetSdk | 21 / 36 |
 | Signature | own key (not included in this repo) |
-| Tested on | iQOO Neo 10 (V2425A), Android 17 (SDK 37), OriginOS 17.0 |
+| Tested on | iQOO Neo 10 (V2425A), Android 17 (SDK 37), OriginOS 7 |
 
 ## Download
 
