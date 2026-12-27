@@ -1,4 +1,4 @@
-﻿# vivo Game Space — standalone mod (Modded by Jee)
+﻿# vivo Game Space — standalone mod
 
 A standalone **Game Space** for vivo / iQOO (OriginOS) phones, extracted from **vivo Game Center 7.2.92.4**
 (`com.vivo.game`) and repackaged as `com.gamespace.standalone`, so that Game Space can be launched and
