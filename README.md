@@ -62,6 +62,7 @@ Open **Releases → v7.2.92.4** and download `GameSpace-Extracted.apk`. Install 
   badges such as "Relaxing afternoon / You mainly play during Afternoon" and "Game master /
   Played 123 times this week".
 - The **Realm leaderboard** card was hidden (it needs a vivo account).
+- The "(Not signed in - local play data)" hint and its underlined sign-in link next to the title are removed.
 - Time-of-day names (Morning / Midday / Afternoon / Evening / Late night) and labels translated.
 
 ### Settings
